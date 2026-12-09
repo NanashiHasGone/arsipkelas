@@ -1,0 +1,281 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --surface: #faf6ee;
+  --ink: #0a0a0a;
+  --ink-hover: #262626;
+  --muted: #5e5e5e;
+  --faint: #6f6f6f;
+  --line: #e6e1d6;
+  --strong: #0a0a0a;
+
+  --accent: #d52d29;
+  --accent-soft: color-mix(in srgb, var(--accent) 10%, var(--paper));
+  --danger: #d52d29;
+  --danger-soft: color-mix(in srgb, var(--danger) 10%, var(--paper));
+
+  --red: #d52d29;
+  --on-red: #ffffff;
+  --red-soft: color-mix(in srgb, var(--red) 10%, var(--paper));
+  --yellow: #ffc93c;
+  --on-yellow: #0a0a0a;
+  --yellow-soft: color-mix(in srgb, var(--yellow) 22%, var(--paper));
+  --blue: #2f5bff;
+  --on-blue: #ffffff;
+  --blue-soft: color-mix(in srgb, var(--blue) 10%, var(--paper));
+  --green: #19a974;
+  --on-green: #0a0a0a;
+  --green-soft: color-mix(in srgb, var(--green) 12%, var(--paper));
+  --purple: #7c4dff;
+  --on-purple: #ffffff;
+  --purple-soft: color-mix(in srgb, var(--purple) 10%, var(--paper));
+
+  --hero: var(--red);
+  --on-hero: var(--on-red);
+  --hero-line: var(--strong);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0e0e10;
+  --surface: #17171b;
+  --ink: #f4f1ea;
+  --ink-hover: #e4e0d6;
+  --muted: #a7a7ad;
+  --faint: #8f8f95;
+  --line: #2a2a30;
+  --strong: #f4f1ea;
+
+  --accent: #ff5a4f;
+  --accent-soft: color-mix(in srgb, var(--accent) 18%, var(--paper));
+  --danger: #ff5a4f;
+  --danger-soft: color-mix(in srgb, var(--danger) 18%, var(--paper));
+
+  --red: #ff5a4f;
+  --on-red: #0e0e10;
+  --red-soft: color-mix(in srgb, var(--red) 18%, var(--paper));
+  --yellow: #ffd35c;
+  --on-yellow: #0e0e10;
+  --yellow-soft: color-mix(in srgb, var(--yellow) 18%, var(--paper));
+  --blue: #6f8cff;
+  --on-blue: #0e0e10;
+  --blue-soft: color-mix(in srgb, var(--blue) 18%, var(--paper));
+  --green: #3dd598;
+  --on-green: #0e0e10;
+  --green-soft: color-mix(in srgb, var(--green) 18%, var(--paper));
+  --purple: #a78bff;
+  --on-purple: #0e0e10;
+  --purple-soft: color-mix(in srgb, var(--purple) 18%, var(--paper));
+
+  --hero: var(--surface);
+  --on-hero: var(--ink);
+  --hero-line: var(--red);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--paper);
+    color: var(--ink);
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .on-accent :focus-visible {
+    outline-color: var(--on-hero);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .mono-label {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -100px;
+    z-index: 100;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.6rem 0.9rem;
+    font-size: 0.8rem;
+  }
+
+  .skip-link:focus {
+    top: 1rem;
+  }
+
+  /* Tone helpers: every course, chip, and tile sets its own colour pair. */
+  .tone-red {
+    --tone: var(--red);
+    --on-tone: var(--on-red);
+    --tone-soft: var(--red-soft);
+  }
+
+  .tone-yellow {
+    --tone: var(--yellow);
+    --on-tone: var(--on-yellow);
+    --tone-soft: var(--yellow-soft);
+  }
+
+  .tone-blue {
+    --tone: var(--blue);
+    --on-tone: var(--on-blue);
+    --tone-soft: var(--blue-soft);
+  }
+
+  .tone-green {
+    --tone: var(--green);
+    --on-tone: var(--on-green);
+    --tone-soft: var(--green-soft);
+  }
+
+  .tone-purple {
+    --tone: var(--purple);
+    --on-tone: var(--on-purple);
+    --tone-soft: var(--purple-soft);
+  }
+
+  .tone-neutral {
+    --tone: var(--ink);
+    --on-tone: var(--paper);
+    --tone-soft: var(--surface);
+  }
+
+  .search-panel {
+    background-color: var(--hero);
+    color: var(--on-hero);
+    border: 1.5px solid var(--hero-line);
+    box-shadow: 5px 5px 0 var(--strong);
+  }
+
+  .stat-tile {
+    position: relative;
+    background-color: var(--tone);
+    color: var(--on-tone);
+    border: 1.5px solid var(--strong);
+    box-shadow: 4px 4px 0 var(--strong);
+  }
+
+  .stat-tile::before,
+  .stat-tile::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 10px;
+    height: 10px;
+    border: 1.5px solid var(--strong);
+    border-radius: 999px;
+    background: var(--paper);
+    transform: translateY(-50%);
+  }
+
+  .stat-tile::before {
+    left: -6px;
+  }
+
+  .stat-tile::after {
+    right: -6px;
+  }
+
+  .ticket-divider {
+    border-top: 1px dashed color-mix(in srgb, var(--on-tone) 45%, transparent);
+  }
+
+  .stamp {
+    border-width: 1.5px;
+    transform: rotate(-2.5deg);
+  }
+
+  .stamp-pop {
+    animation: stamp-pop 220ms ease-out;
+  }
+
+  @keyframes stamp-pop {
+    0% {
+      transform: scale(1.25) rotate(-7deg);
+    }
+    100% {
+      transform: scale(1) rotate(-2.5deg);
+    }
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  a[href],
+  button:not(:disabled),
+  summary {
+    transition-property: color, background-color, border-color, box-shadow, transform;
+    transition-duration: 150ms;
+    transition-timing-function: ease;
+  }
+
+  a[href]:hover,
+  button:not(:disabled):hover,
+  summary:hover {
+    transform: translateY(-1px);
+  }
+
+  a[href]:active,
+  button:not(:disabled):active,
+  summary:active {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  a[href]:hover,
+  button:not(:disabled):hover,
+  summary:hover,
+  a[href]:active,
+  button:not(:disabled):active,
+  summary:active {
+    transform: none;
+  }
+}

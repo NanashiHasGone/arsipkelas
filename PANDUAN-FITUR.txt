@@ -1,0 +1,1633 @@
+================================================================================
+ARSIPKELAS
+Panduan Fitur dan Cara Penggunaan
+================================================================================
+
+Dokumen ini menjelaskan ArsipKelas dari sudut pandang pengguna: fitur apa saja
+yang tersedia, apa kegunaannya, dan bagaimana cara memakainya. Dokumen ini
+sengaja tidak membahas hal teknis seperti cara aplikasi dibangun, bahasa
+pemrograman, atau cara data disimpan di dalam browser.
+
+Isi dokumen:
+
+  1.  Apa itu ArsipKelas
+  2.  Manfaat utama
+  3.  Siapa yang cocok memakai
+  4.  Sebelum mulai
+  5.  Mulai cepat dalam 5 menit
+  6.  Mengenal navigasi
+  7.  Peran pengguna dan hak akses
+  8.  Beranda
+  9.  Halaman Arsip
+  10. Pencarian
+  11. Filter dan urutan
+  12. Halaman Tenggat
+  13. Status pengerjaan
+  14. Halaman Mata Kuliah
+  15. Detail mata kuliah
+  16. Menambah dan mengubah entri
+  17. Jenis entri: materi dan tugas
+  18. Tautan dan sumber
+  19. Unggah berkas
+  20. Tenggat dan hitung mundur
+  21. Detail entri
+  22. Tautan bermasalah
+  23. Halaman Pengelola
+  24. Mode Pengelola dan PIN
+  25. Kelola berkas lokal
+  26. Mengosongkan data
+  27. Ringkasan data
+  28. Tema terang dan gelap
+  29. Notifikasi browser
+  30. Penyimpanan data dan privasi
+  31. Alur kerja yang disarankan
+  32. Tips penggunaan
+  35. Batasan yang perlu diketahui
+  36. Pemecahan masalah
+  37. Istilah penting
+
+
+================================================================================
+1. APA ITU ARSIPKELAS
+================================================================================
+
+ArsipKelas adalah website yang membantu satu kelas menyimpan dan menemukan
+materi serta tugas dalam satu tempat.
+
+Bayangkan sebuah kelas memiliki banyak tautan Google Drive, file presentasi,
+catatan tugas, dan pengumuman tenggat yang tersebar di grup chat. ArsipKelas
+mengubahnya menjadi daftar yang rapi per mata kuliah, pertemuan, jenis, dan
+tenggat.
+
+Setiap baris arsip dapat berisi:
+
+  - Judul materi atau tugas.
+  - Mata kuliah dan pertemuan ke berapa.
+  - Tautan ke sumber asli, misalnya Google Drive atau e-learning.
+  - Berkas yang diunggah dari perangkat sendiri.
+  - Isi teks tugas atau catatan tambahan.
+  - Tenggat untuk tugas.
+  - Status pengerjaan: Belum atau Sudah.
+  - Keterangan siapa yang menambahkan.
+
+ArsipKelas bukan pengganti Google Drive, e-learning, atau grup kelas. Aplikasi
+ini adalah indeks dan papan pantau. Isi file dan tautan tetap berasal dari
+sumber aslinya.
+
+
+================================================================================
+2. MANFAAT UTAMA
+================================================================================
+
+  1.  Materi dan tugas tidak lagi tenggelam di grup chat.
+      Semua tautan penting bisa dicari kembali berdasarkan judul, mata kuliah,
+      pertemuan, jenis, sumber, atau status.
+
+  2.  Tenggat lebih mudah dipantau.
+      Tugas dikelompokkan menjadi Terlewat, Hari ini, Minggu ini, Nanti, dan
+      Sudah. Setiap tugas juga punya kode tenggat dan hitung mundur.
+
+  3.  Satu kelas punya satu sumber informasi.
+      Pengelola kelas dapat menambahkan materi dan tugas, sementara mahasiswa
+      dapat melihat dan menandai progresnya sendiri.
+
+  4.  Data bisa dibawa dan dicadangkan.
+      Seluruh data kelas dapat diunduh sebagai satu berkas JSON, lalu dimuat
+      kembali di perangkat lain.
+
+  5.  Tetap nyaman di ponsel maupun komputer.
+      Tampilan menyesuaikan layar, dengan navigasi bawah di ponsel dan navigasi
+      atas di layar lebar.
+
+  6.  Bisa dipakai dalam mode terang atau gelap.
+      Pilihan tema tersimpan di perangkat dan tidak mengubah isi data.
+
+
+================================================================================
+3. SIAPA YANG COCOK MEMAKAI
+================================================================================
+
+  - Mahasiswa
+    Mencari materi, membuka tautan, membaca tugas, memantau tenggat, dan
+    menandai status pengerjaan.
+
+  - Pengurus kelas, komti, atau perwakilan kelas
+    Menambahkan mata kuliah, materi, dan tugas; memperbarui tautan; serta
+    mencadangkan data kelas. Gunakan mode Pengelola.
+
+  - Dosen atau asisten yang membantu administrasi kelas
+    Dapat memakai mode Pengelola untuk menyusun arsip, dengan catatan data
+    bersifat lokal di perangkat yang dipakai.
+
+  - Pengguna yang ingin mencoba aplikasi
+    Data awal berisi lima mata kuliah contoh. Arsip entri dimulai kosong,
+    sehingga aman untuk mencoba tanpa mengotori data kelas sungguhan.
+
+
+================================================================================
+4. SEBELUM MULAI
+================================================================================
+
+Yang perlu diketahui sebelum memakai:
+
+  - Buka website ArsipKelas di browser modern, misalnya Chrome, Edge, Firefox,
+    atau Safari versi terbaru.
+
+  - Data kelas tersimpan di browser pada perangkat yang Anda gunakan. Data
+    tidak otomatis muncul di perangkat lain.
+
+  - Saat pertama kali dibuka, tersedia lima mata kuliah contoh:
+    Pengkajian dan Penerapan Teknologi, Jaringan Komputer, Basis Data,
+    Pemrograman Web, dan Struktur Data. Daftar entri masih kosong.
+
+  - Mode awal adalah Mahasiswa (hanya melihat). Untuk menambah atau mengubah
+    data, masuk ke mode Pengelola.
+
+  - PIN demo mode Pengelola adalah: komti2026
+
+  - Data disimpan di perangkat dan browser yang sedang dipakai.
+
+  - Berkas yang diunggah tersimpan di perangkat ini saja dan tidak ikut
+    tersalin otomatis ke perangkat lain. Untuk berbagi file dengan teman sekelas, gunakan tautan Google
+    Drive atau e-learning.
+
+
+================================================================================
+5. MULAI CEPAT DALAM 5 MENIT
+================================================================================
+
+Langkah paling singkat untuk mencoba seluruh alur:
+
+  1.  Buka halaman Beranda.
+      Perhatikan kotak pencarian, dua kotak ringkasan (total tugas dan total
+      materi), daftar tenggat terdekat, dan daftar mata kuliah.
+
+  2.  Masuk ke mode Pengelola.
+      Klik tombol akun (ikon pengguna) di kanan atas, lalu masukkan PIN komti2026.
+
+  3.  Tambahkan data.
+      Klik tombol Tambah, atau buka halaman Arsip lalu klik tombol Tambah.
+      Pilih jenis Materi atau Tugas, isi judul, pilih mata kuliah, lalu isi
+      tautan atau unggah berkas.
+
+  4.  Simpan.
+      Setelah muncul pemberitahuan berhasil, entri akan tampil di halaman
+      Arsip dan Beranda.
+
+  5.  Periksa halaman Tenggat.
+      Tugas yang memiliki tenggat akan masuk ke kelompok yang sesuai.
+
+  6.  Coba cari dan filter.
+      Buka halaman Arsip, ketik kata kunci, lalu coba filter mata kuliah, jenis,
+      sumber, status, dan urutan.
+
+  7.  Periksa panel Pengelola.
+      Lihat ringkasan data dan kelola berkas lokal bila diperlukan.
+
+  8.  Kembali ke mode Mahasiswa.
+      Klik tombol akun (ikon pengguna) di kanan atas. Mode Pengelola akan berakhir.
+
+
+================================================================================
+6. MENGENAL NAVIGASI
+================================================================================
+
+Navigasi atas (layar lebar):
+
+  - Beranda       Ringkasan kelas dan jalan pintas.
+  - Arsip         Daftar seluruh materi dan tugas.
+  - Tenggat       Daftar tugas berdasarkan waktu tenggat.
+  - Mata Kuliah   Daftar mata kuliah dan entrinya.
+  - Pengelola     Berkas lokal, pengosongan data, dan ringkasan.
+                  Hanya muncul saat mode Pengelola aktif.
+
+Navigasi bawah (ponsel):
+
+  - Tombol Beranda, Arsip, Tenggat, dan Matkul selalu tersedia.
+  - Tombol Kelola muncul saat mode Pengelola aktif.
+
+Elemen lain:
+
+  - Tombol tema (ikon bulan/matahari) di kanan atas untuk mengganti mode
+    terang atau gelap.
+
+  - Tombol akun (ikon pengguna) di sebelah tombol tema untuk masuk ke mode
+    Pengelola atau kembali ke mode Mahasiswa. Titik kecil pada ikon menandakan
+    mode Pengelola sedang aktif.
+
+  - Tombol menu (ikon garis tiga) di paling pojok kanan atas. Klik untuk
+    membuka daftar navigasi ke semua halaman yang tersedia, termasuk Pengelola
+    saat mode Pengelola aktif. Menu menutup sendiri setelah halaman dipilih,
+    saat area di luar menu diklik, atau saat tombol Escape ditekan.
+
+  - Tombol Tambah mengambang di kanan bawah saat mode Pengelola aktif, kecuali
+    di halaman Pengelola. Tombol ini membuka formulir entri baru.
+
+  - Tombol Lewati ke konten membantu pengguna keyboard langsung menuju isi
+    halaman.
+
+  - Elemen yang bisa diklik, seperti tautan, tombol, dan judul yang dapat
+    dibuka, memberi animasi angkat halus saat kursor menyentuhnya.
+
+Membuka halaman:
+
+  - Klik menu di navigasi atas atau bawah.
+  - Alamat halaman berubah sesuai menu, sehingga bisa di-bookmark atau dibagikan.
+  - Halaman yang sedang aktif ditandai dengan warna berbeda.
+
+
+================================================================================
+7. PERAN PENGGUNA DAN HAK AKSES
+================================================================================
+
+Ada dua peran:
+
+  A. Mahasiswa (lihat)
+
+     Dapat:
+       - Melihat beranda, arsip, tenggat, dan mata kuliah.
+       - Membuka detail entri.
+       - Membuka tautan ke sumber asli.
+       - Mengunduh dan mempratinjau berkas yang tersedia.
+       - Menyalin tautan.
+       - Mengubah status pengerjaan tugas.
+       - Memakai pencarian, filter, dan tema.
+
+     Tidak dapat:
+       - Menambah, mengubah, atau menghapus entri.
+       - Menambah, mengubah, atau menghapus mata kuliah.
+       - Menandai tautan bermasalah.
+       - Membuka halaman Pengelola.
+       - Memakai tombol Tambah.
+
+  B. Pengelola (edit)
+
+     Dapat melakukan semua yang bisa dilakukan Mahasiswa, ditambah:
+       - Menambah, mengubah, dan menghapus entri.
+       - Menambah, mengubah, dan menghapus mata kuliah.
+       - Menandai tautan sebagai bermasalah atau normal kembali.
+       - Membuka halaman Pengelola.
+       - Mengelola berkas lokal.
+       - Mengosongkan entri atau seluruh data.
+       - Memakai tombol Tambah mengambang.
+
+Cara berpindah peran:
+
+  1.  Klik tombol akun (ikon pengguna) di kanan atas.
+  2.  Jika sedang Mahasiswa, masukkan PIN demo komti2026 lalu klik Masuk.
+  3.  Jika sedang Pengelola, klik tombol akun (ikon pengguna) untuk langsung
+      kembali ke mode Mahasiswa.
+
+Catatan:
+
+  - Mode Pengelola bertahan selama tab browser masih terbuka. Menutup tab
+    membuat sesi berakhir.
+  - PIN ini adalah simulasi untuk keperluan demo, bukan keamanan sungguhan.
+  - Peran tidak mengubah data. Peran hanya menentukan tombol dan aksi yang
+    tersedia.
+
+
+================================================================================
+8. BERANDA
+================================================================================
+
+Beranda adalah ringkasan kelas.
+
+Isi Beranda:
+
+  1.  Kotak pencarian di bagian atas.
+      Ketik kata kunci lalu tekan Enter. Anda akan dibawa ke halaman Arsip
+      dengan pencarian yang sudah terisi. Jika kotak dibiarkan kosong, Enter
+      membuka seluruh arsip.
+
+  2.  Dua kotak ringkasan.
+      - Total tugas (biru): jumlah seluruh entri berjenis tugas yang ada.
+      - Total materi (kuning): jumlah seluruh entri berjenis materi yang ada.
+      Klik kotak Total tugas untuk membuka Arsip yang sudah tersaring ke tugas,
+      atau Total materi untuk membuka Arsip yang tersaring ke materi.
+
+  3.  Tenggat terdekat.
+      Menampilkan maksimal lima tugas yang belum berstatus Sudah, diurutkan dari
+      tenggat paling dekat. Setiap baris menampilkan kode tenggat dan hitung
+      mundur. Klik baris untuk membuka halaman Tenggat. Tautan Semua juga
+      menuju halaman Tenggat.
+
+  4.  Mata kuliah.
+      Menampilkan daftar mata kuliah beserta jumlah entri. Klik satu mata
+      kuliah untuk membuka Arsip yang sudah tersaring untuk mata kuliah
+      tersebut. Tautan Semua menuju halaman Mata Kuliah.
+
+Jika belum ada data sama sekali:
+
+  - Akan muncul ajakan untuk menambahkan tugas atau materi pertama.
+  - Dalam mode Mahasiswa, muncul keterangan bahwa pengelola belum menambahkan
+    data.
+
+Kegunaan Beranda:
+
+  - Memberi gambaran cepat kondisi kelas.
+  - Menjadi jalan pintas ke pencarian dan tenggat.
+  - Membantu melihat mata kuliah mana yang paling banyak entrinya.
+
+
+================================================================================
+9. HALAMAN ARSIP
+================================================================================
+
+Halaman Arsip adalah daftar utama seluruh materi dan tugas.
+
+Setiap baris arsip menampilkan:
+
+  - Nomor urut.
+  - Judul entri.
+  - Label jenis: Materi atau Tugas.
+  - Nama mata kuliah dan pertemuan.
+  - Sumber: Google Drive, E-learning, Berkas, atau Lainnya.
+  - Penanda BERKAS atau DEMO jika entri memiliki berkas.
+  - Untuk tugas: kode tenggat dan status pengerjaan.
+  - Tombol Buka untuk tautan, atau untuk membuka detail jika entri hanya
+    memiliki berkas.
+  - Menu aksi (tiga titik) untuk tindakan tambahan.
+
+Cara membuka detail:
+
+  - Klik judul atau area teks baris. Detail akan terbuka dalam panel.
+  - Di dalam detail, Anda bisa membaca isi, membuka tautan, mengunduh berkas,
+    mempratinjau, menyalin tautan, atau memakai aksi pengelola.
+
+Isi menu aksi pada baris:
+
+  - Salin tautan, jika entri punya tautan.
+  - Unduh berkas, jika entri punya berkas.
+  - Ubah, hanya untuk Pengelola.
+  - Tandai tautan bermasalah atau Tandai tautan normal, hanya untuk Pengelola.
+  - Hapus, hanya untuk Pengelola.
+
+Kondisi kosong:
+
+  - Belum ada arsip: muncul penjelasan dan, untuk Pengelola, tombol menambah
+    entri pertama.
+  - Tidak ada hasil: muncul saat pencarian atau filter tidak menemukan apa pun.
+    Gunakan tombol Reset filter untuk kembali.
+  - Data belum ditambahkan pengelola: muncul untuk Mahasiswa.
+
+Kegunaan:
+
+  - Menjadi tempat mencari materi lama.
+  - Menjadi daftar kerja yang bisa difilter.
+  - Menjadi pintu masuk ke detail, tautan, dan berkas.
+
+
+================================================================================
+10. PENCARIAN
+================================================================================
+
+Pencarian tersedia di Beranda dan halaman Arsip.
+
+Cara memakai:
+
+  1.  Klik kotak pencarian.
+  2.  Ketik kata kunci.
+  3.  Tekan Enter, atau langsung lihat daftar yang tersaring di halaman Arsip.
+  4.  Klik tombol X di dalam kotak untuk menghapus kata kunci.
+
+Yang dicari:
+
+  - Judul entri.
+  - Nama mata kuliah.
+  - Kode mata kuliah.
+  - Nomor pertemuan, misalnya "pertemuan ke-3".
+  - Catatan.
+  - Isi teks tugas.
+  - Nama berkas.
+
+Cara kerja pencarian:
+
+  - Pencarian tidak membedakan huruf besar dan kecil.
+  - Tanda baca dan aksen huruf diabaikan.
+  - Jika Anda mengetik beberapa kata, semua kata harus ditemukan. Contoh:
+    "tugas basis" akan mencari entri yang mengandung "tugas" dan "basis".
+  - Kata kunci yang sangat umum dapat menemukan banyak entri. Persempit dengan
+    filter mata kuliah atau jenis.
+
+Kegunaan:
+
+  - Menemukan file lama tanpa membuka satu per satu.
+  - Mencari tugas berdasarkan potongan judul atau isi.
+  - Mencari berdasarkan nama dosen? Tidak. Nama dosen tidak termasuk dalam
+    pencarian arsip; gunakan halaman Mata Kuliah untuk melihat dosen.
+
+
+================================================================================
+11. FILTER DAN URUTAN
+================================================================================
+
+Filter membantu mempersempit daftar arsip.
+
+Filter cepat:
+
+  - Mata kuliah: pilih satu mata kuliah atau biarkan kosong untuk semua.
+  - Jenis: Materi, Tugas, atau semua jenis.
+
+Filter lain (klik tombol Filter lain):
+
+  - Pertemuan: pilih pertemuan 1 sampai 16.
+  - Sumber: Google Drive, E-learning, Berkas, atau Lainnya.
+  - Status tugas: Belum atau Sudah.
+    Filter status hanya menampilkan tugas, karena materi tidak memiliki status.
+  - Urutan:
+      Terbaru          Paling baru ditambahkan lebih dulu.
+      Judul A-Z        Berdasarkan abjad judul.
+      Tenggat terdekat Tugas diurutkan dari tenggat paling dekat, lalu entri
+                       lain berdasarkan yang terbaru.
+  - Hanya tautan bermasalah: menampilkan entri yang ditandai bermasalah.
+
+Filter aktif:
+
+  - Setiap filter yang aktif muncul sebagai chip di bawah bilah filter.
+  - Klik tanda X pada chip untuk menghapus filter tersebut.
+  - Klik Reset untuk menghapus semua filter sekaligus.
+  - Jumlah filter lain yang aktif ditampilkan pada tombol Filter lain.
+
+Kegunaan:
+
+  - Menyiapkan daftar belajar per mata kuliah.
+  - Melihat hanya tugas yang belum berstatus Sudah.
+  - Menemukan tautan yang perlu diperbarui.
+  - Menyusun tugas berdasarkan tenggat terdekat.
+
+
+================================================================================
+12. HALAMAN TENGGAT
+================================================================================
+
+Halaman Tenggat khusus menampilkan tugas yang memiliki tanggal tenggat.
+
+Bagian atas:
+
+  - Jumlah tugas yang memiliki tenggat.
+  - Tombol atau keterangan notifikasi browser.
+  - Keterangan jumlah tugas yang belum memiliki tenggat, jika ada.
+
+Kelompok tenggat:
+
+  1.  Terlewat
+      Tugas yang tenggatnya sudah lewat dan statusnya belum Sudah.
+
+  2.  Hari ini
+      Tugas yang tenggatnya jatuh pada hari ini.
+
+  3.  Minggu ini
+      Tugas yang tenggatnya 2 sampai 7 hari lagi.
+
+  4.  Nanti
+      Tugas yang tenggatnya lebih dari 7 hari lagi.
+
+  5.  Sudah
+      Tugas yang statusnya Sudah. Bagian ini bisa dibuka dan ditutup.
+
+Setiap baris tugas menampilkan:
+
+  - Judul tugas.
+  - Mata kuliah, yang bisa diklik untuk membuka detail mata kuliah.
+  - Kode tenggat, misalnya TERLEWAT, HARI INI, H-1, H-3, atau AMAN.
+  - Hitung mundur, misalnya "2 hari lagi" atau "5 jam lagi".
+  - Pilihan status: Belum atau Sudah.
+
+Cara memakai:
+
+  1.  Buka halaman Tenggat.
+  2.  Mulai dari kelompok Terlewat atau Hari ini.
+  3.  Klik status tugas untuk memperbarui pengerjaan.
+  4.  Tugas yang sudah Sudah akan pindah ke bagian Sudah dan tidak lagi
+      dihitung sebagai terlewat.
+  5.  Gunakan halaman ini setiap hari sebagai daftar prioritas.
+
+Kegunaan:
+
+  - Melihat apa yang harus dikerjakan hari ini.
+  - Menemukan tugas yang terlewat.
+  - Menandai progres tanpa mengubah isi arsip.
+  - Menyembunyikan tugas berstatus Sudah agar fokus ke yang belum.
+
+Catatan:
+
+  - Tugas tanpa tanggal tenggat tidak masuk daftar ini. Tugas seperti itu tetap
+    ada di halaman Arsip.
+  - Perhitungan hari menggunakan zona waktu Indonesia Barat (WIB).
+  - Status Terlewat dihitung berdasarkan tanggal, sedangkan hitung mundur
+    "jam lagi" dihitung berdasarkan waktu.
+
+
+================================================================================
+13. STATUS PENGERJAAN
+================================================================================
+
+Setiap tugas memiliki satu dari dua status:
+
+  - Belum  Belum dikerjakan. Ini status awal.
+  - Sudah  Sudah dikerjakan.
+
+Cara mengubah:
+
+  1.  Buka halaman Tenggat.
+  2.  Pada baris tugas, klik salah satu tombol status.
+  3.  Akan muncul pemberitahuan bahwa status berhasil diubah.
+
+Atau:
+
+  1.  Buka detail entri tugas dari halaman Arsip.
+  2.  Status terlihat di bagian informasi detail.
+  3.  Untuk mengubahnya, gunakan pilihan status di halaman Tenggat.
+
+Yang perlu diketahui:
+
+  - Status tersimpan di perangkat ini.
+  - Status adalah penanda pribadi di perangkat tersebut.
+  - Tugas berstatus Sudah tidak dihitung sebagai terlewat.
+  - Menghapus entri atau mengosongkan data juga menghapus status terkait.
+
+Kegunaan:
+
+  - Membuat daftar prioritas pribadi.
+  - Memberi rasa progres karena tugas berstatus Sudah dipisahkan.
+
+
+================================================================================
+14. HALAMAN MATA KULIAH
+================================================================================
+
+Halaman Mata Kuliah menampilkan seluruh mata kuliah.
+
+Setiap baris menampilkan:
+
+  - Penanda warna mata kuliah.
+  - Nama mata kuliah.
+  - Jumlah materi dan tugas.
+  - Tombol panah untuk membuka detail.
+  - Menu aksi untuk Pengelola: Ubah dan Hapus.
+
+Cara memakai:
+
+  1.  Buka halaman Mata Kuliah.
+  2.  Klik nama mata kuliah untuk melihat semua entrinya.
+  3.  Gunakan menu aksi untuk mengubah nama, kode, atau dosen.
+  4.  Gunakan Hapus untuk menghapus mata kuliah beserta seluruh entrinya.
+
+Menambah mata kuliah:
+
+  1.  Klik tombol Tambah di kanan atas halaman Mata Kuliah.
+  2.  Isi nama mata kuliah. Nama wajib dan minimal 2 karakter.
+  3.  Kode dan nama dosen bersifat opsional.
+  4.  Pilih warna stripe pada bagian Warna stripe:
+      - Otomatis: warna dipilihkan aplikasi.
+      - Salah satu lingkaran warna: Merah, Kuning, Biru, Hijau, atau Ungu.
+      - Warna lain: buka pemilih warna (color wheel) untuk memilih warna
+        khusus. Kode warna yang dipilih akan ditampilkan di sebelahnya.
+  5.  Klik Simpan.
+
+Aturan mata kuliah:
+
+  - Nama mata kuliah tidak boleh sama dengan mata kuliah lain.
+  - Nama maksimal 60 karakter.
+  - Kode maksimal 12 karakter.
+  - Nama dosen maksimal 60 karakter.
+  - Setiap mata kuliah memiliki warna penanda yang muncul sebagai stripe di
+    daftar mata kuliah, daftar arsip, halaman tenggat, detail entri, dan
+    beranda. Warna membantu membedakan mata kuliah secara visual.
+  - Warna dapat diubah kapan saja lewat menu aksi Ubah.
+
+Menghapus mata kuliah:
+
+  - Akan muncul konfirmasi yang menyebutkan berapa entri yang ikut terhapus.
+  - Jika ada berkas lokal di dalamnya, jumlah berkas yang ikut terhapus juga
+    disebutkan.
+  - Setelah dihapus, entri dan status pengerjaan terkait ikut hilang.
+
+Kegunaan:
+
+  - Melihat struktur kelas.
+  - Menemukan mata kuliah dengan cepat.
+  - Mengelola daftar mata kuliah tanpa menyentuh arsip satu per satu.
+
+
+================================================================================
+15. DETAIL MATA KULIAH
+================================================================================
+
+Halaman detail mata kuliah menampilkan:
+
+  - Tautan kembali ke daftar mata kuliah.
+  - Nama mata kuliah sebagai judul.
+  - Kode dan nama dosen.
+  - Tombol Tambah untuk menambah entri pada mata kuliah tersebut.
+  - Tombol Ubah untuk mengubah data mata kuliah (Pengelola).
+  - Daftar seluruh entri milik mata kuliah itu.
+
+Cara memakai:
+
+  1.  Dari halaman Mata Kuliah, klik salah satu mata kuliah.
+  2.  Gunakan tombol Tambah untuk langsung menambahkan entri dengan mata
+      kuliah tersebut sudah terpilih.
+  3.  Klik salah satu entri untuk membuka detailnya.
+  4.  Gunakan tombol kembali untuk ke daftar mata kuliah.
+
+Jika belum ada entri:
+
+  - Muncul penjelasan bahwa belum ada entri.
+  - Untuk Pengelola, tersedia tombol Tambah entri.
+  - Untuk Mahasiswa, muncul keterangan bahwa pengelola belum menambahkan data.
+
+Kegunaan:
+
+  - Melihat semua materi dan tugas dalam satu mata kuliah.
+  - Menambahkan entri tanpa memilih ulang mata kuliah.
+  - Memeriksa apakah suatu pertemuan sudah punya materi atau tugas.
+
+
+================================================================================
+16. MENAMBAH DAN MENGUBAH ENTRI
+================================================================================
+
+Hanya Pengelola yang dapat menambah atau mengubah entri.
+
+Cara membuka formulir tambah:
+
+  - Klik tombol Tambah mengambang di kanan bawah, atau
+  - Buka halaman Arsip lalu klik Tambah, atau
+  - Buka detail mata kuliah lalu klik Tambah, atau
+  - Dari kondisi arsip kosong, klik ajakan menambah entri pertama.
+
+Formulir entri berisi:
+
+  1.  Jenis
+      Pilih Materi atau Tugas. Pilihan ini memengaruhi kolom yang muncul.
+      Tombol Materi berwarna kuning dan tombol Tugas berwarna biru agar mudah
+      dibedakan.
+
+  2.  Judul
+      Wajib diisi, minimal 3 karakter dan maksimal 120 karakter.
+      Contoh: "Slide pertemuan 3" atau "Tugas membuat ERD".
+
+  3.  Mata kuliah
+      Pilih mata kuliah yang sudah ada.
+      Saat menambah entri baru, tersedia pilihan "+ Mata kuliah baru". Jika
+      dipilih, isi nama mata kuliah baru, lalu entri akan dibuat bersama mata
+      kuliah tersebut.
+
+  4.  Tautan
+      Tempel tautan sumber. Tautan tanpa awalan http atau https akan otomatis
+      dianggap https.
+      Jika tautan sudah dipakai entri lain, muncul peringatan. Peringatan ini
+      tidak memblokir penyimpanan.
+
+  5.  Unggah berkas
+      Seret file ke kotak unggah atau klik Pilih file.
+      Satu entri hanya boleh memiliki satu berkas.
+      Jika sudah ada berkas, tersedia tombol Ganti dan Hapus.
+
+  6.  Tenggat (khusus Tugas)
+      Isi tanggal dan jam tenggat. Keduanya wajib untuk tugas.
+
+  7.  Isi tugas (khusus Tugas)
+      Tulis instruksi, soal, atau ringkasan tugas. Maksimal 5.000 karakter.
+
+  8.  Tambahan (bisa dibuka/tutup)
+      - Pertemuan: 1 sampai 16.
+      - Disampaikan lewat: sumber tautan. Jika ada berkas, sumber otomatis
+        menjadi Berkas dan tidak bisa diubah.
+      - Catatan: maksimal 400 karakter.
+      - Ditambahkan oleh: nama penambah, maksimal 60 karakter. Nama terakhir
+        yang dipakai akan otomatis terisi pada entri berikutnya.
+
+Menyimpan:
+
+  - Klik Simpan.
+  - Jika ada isian yang kurang, muncul pesan kesalahan di dekat kolom terkait.
+  - Jika berhasil, muncul pemberitahuan dan formulir tertutup.
+  - Entri baru langsung terlihat di daftar.
+
+Mengubah entri:
+
+  1.  Buka menu aksi pada baris arsip, atau buka detail entri.
+  2.  Klik Ubah.
+  3.  Formulir terisi dengan data lama, termasuk berkas yang sudah terlampir.
+  4.  Ubah bagian yang perlu, misalnya memperpanjang tanggal atau jam tenggat,
+      lalu klik Simpan.
+  5.  Berkas lama tidak perlu diunggah ulang. Gunakan Ganti hanya jika ingin
+      memilih berkas lain, atau Hapus untuk melepasnya.
+  6.  Waktu "Diperbarui" akan berubah.
+
+Membatalkan:
+
+  - Klik Batal, tombol X, atau klik area di luar panel.
+  - Tekan Escape untuk menutup panel.
+
+Aturan penting:
+
+  - Materi wajib memiliki tautan atau berkas.
+  - Tugas wajib memiliki tautan, berkas, atau isi teks.
+  - Tugas wajib memiliki tanggal dan jam tenggat.
+  - Tautan harus berupa alamat http atau https yang valid.
+  - Tautan WhatsApp ditolak karena undangan grup mudah kedaluwarsa. Gunakan
+    Google Drive, e-learning, berkas, atau tulis isi tugas sebagai teks.
+  - Jika sumber diubah menjadi Berkas, berkas harus dipilih.
+  - Menyunting entri tidak mengubah status pengerjaannya.
+
+Kegunaan formulir yang lengkap:
+
+  - Menjaga arsip tetap konsisten.
+  - Mengurangi tautan rusak dan data ganda.
+  - Memudahkan orang lain memahami konteks entri.
+  - Menyediakan cadangan teks jika tautan tidak bisa dibuka.
+
+
+================================================================================
+17. JENIS ENTRI: MATERI DAN TUGAS
+================================================================================
+
+MATERI
+
+  Kegunaan:
+    Menyimpan bahan belajar, slide, dokumen, rekaman, atau tautan referensi.
+
+  Syarat:
+    - Judul.
+    - Mata kuliah.
+    - Minimal satu dari: tautan atau berkas.
+
+  Kolom khusus:
+    - Tidak memiliki tenggat.
+    - Tidak memiliki status pengerjaan.
+    - Tidak muncul di halaman Tenggat.
+
+  Contoh:
+    - "Slide pertemuan 5 - Normalisasi Basis Data"
+    - "Rekaman kelas Jaringan Komputer"
+    - "Modul praktikum Struktur Data"
+
+TUGAS
+
+  Kegunaan:
+    Mencatat pekerjaan yang harus diselesaikan beserta tenggatnya.
+
+  Syarat:
+    - Judul.
+    - Mata kuliah.
+    - Minimal satu dari: tautan, berkas, atau isi teks.
+    - Tanggal dan jam tenggat.
+
+  Kolom khusus:
+    - Tenggat.
+    - Isi tugas.
+    - Status pengerjaan.
+    - Muncul di halaman Tenggat dan ringkasan Beranda.
+
+  Contoh:
+    - "Tugas 2 - Membuat ERD"
+    - "Kuis online Pemrograman Web"
+    - "Laporan praktikum Jaringan Komputer"
+
+
+================================================================================
+18. TAUTAN DAN SUMBER
+================================================================================
+
+Sumber yang tersedia saat menambah entri:
+
+  - Google Drive
+  - E-learning
+  - Berkas
+  - Lainnya
+
+Cara memakai tautan:
+
+  1.  Tempel tautan di kolom Tautan.
+  2.  Aplikasi mencoba mendeteksi sumber dari alamat tautan.
+  3.  Anda tetap bisa mengubah pilihan sumber di bagian Tambahan, kecuali jika
+      entri memakai berkas.
+  4.  Klik Simpan.
+
+Deteksi otomatis:
+
+  - Tautan drive.google.com atau docs.google.com dianggap Google Drive.
+  - Tautan yang mengandung elearning, lms, atau moodle dianggap E-learning.
+  - Selain itu dianggap Lainnya.
+
+Membuka tautan:
+
+  - Dari baris arsip, klik tombol Buka.
+  - Dari detail entri, klik Buka tautan.
+  - Tautan terbuka di tab baru.
+  - Tersedia tombol Salin untuk menyalin alamat tautan.
+
+Tautan ganda:
+
+  - Jika tautan yang sama sudah dipakai entri lain, muncul peringatan.
+  - Peringatan tidak menghalangi penyimpanan, karena kadang satu tautan memang
+    dipakai untuk beberapa entri.
+  - Gunakan peringatan ini untuk menghindari duplikasi yang tidak disengaja.
+
+Tautan WhatsApp:
+
+  - Tautan wa.me atau whatsapp.com ditolak.
+  - Alasan: undangan grup mudah kedaluwarsa dan bukan arsip yang stabil.
+  - Ganti dengan tautan Drive, e-learning, berkas, atau isi teks.
+
+Kegunaan:
+
+  - Menjaga asal-usul materi tetap jelas.
+  - Memudahkan pemfilteran berdasarkan sumber.
+  - Menghindari kebingungan saat mencari file yang sama.
+
+
+================================================================================
+19. UNGGAH BERKAS
+================================================================================
+
+ArsipKelas dapat menyimpan satu berkas per entri.
+
+Jenis berkas yang didukung:
+
+  - Dokumen: PDF, DOC, DOCX
+  - Presentasi: PPT, PPTX
+  - Spreadsheet: XLS, XLSX, CSV
+  - Teks: TXT
+  - Arsip: ZIP
+  - Gambar: PNG, JPG, JPEG, WEBP
+
+Batas ukuran:
+
+  - Maksimal 10 MB per berkas.
+  - Berkas kosong tidak bisa diunggah.
+  - Jenis berkas yang berisiko, seperti halaman HTML, SVG, JavaScript, atau
+    program yang dapat dijalankan, tidak diizinkan.
+
+Cara mengunggah:
+
+  1.  Buka formulir tambah atau ubah entri.
+  2.  Cari bagian Unggah file.
+  3.  Seret berkas ke kotak unggah, atau klik Pilih file.
+  4.  Tunggu proses penyimpanan selesai. Akan ada indikator progres.
+  5.  Berkas tampil dengan nama, ukuran, jenis, dan mode.
+  6.  Klik Simpan untuk menyimpan entri.
+
+Mengganti atau menghapus berkas:
+
+  - Klik Ganti untuk memilih berkas lain.
+  - Klik Hapus untuk melepas berkas dari entri.
+  - Jika berkas diganti, berkas lama yang tersimpan lokal akan dibersihkan.
+  - Jika entri dihapus, berkas lokalnya juga dihapus.
+
+Mode berkas:
+
+  - LOKAL: isi berkas benar-benar tersimpan di perangkat ini.
+  - DEMO: hanya nama dan ukuran yang tersimpan. Ini terjadi jika penyimpanan
+    berkas di browser tidak tersedia.
+
+Pratinjau:
+
+  - PDF dapat dipratinjau di dalam panel detail.
+  - Gambar PNG, JPG, JPEG, dan WEBP dapat dipratinjau.
+  - Jenis lain dapat diunduh, lalu dibuka dengan aplikasi yang sesuai.
+
+Berbagi berkas:
+
+  - Berkas lokal hanya ada di perangkat yang mengunggah.
+  - Isi berkas tersimpan lokal di perangkat ini.
+  - Teman sekelas di perangkat lain tidak dapat mengunduh berkas lokal Anda.
+  - Untuk berbagi, gunakan tautan Google Drive atau e-learning. Unggahan lokal
+    cocok untuk arsip pribadi atau demo di satu perangkat.
+
+Kegunaan:
+
+  - Menyimpan salinan cepat tanpa berpindah aplikasi.
+  - Melampirkan tugas atau slide saat tautan belum tersedia.
+  - Tetap bisa membaca detail berkas meskipun isinya tidak dapat dibuka.
+
+
+================================================================================
+20. TENGGAT DAN HITUNG MUNDUR
+================================================================================
+
+Tenggat hanya berlaku untuk tugas.
+
+Saat mengisi tenggat:
+
+  1.  Pilih tanggal.
+  2.  Pilih jam.
+  3.  Simpan tugas.
+
+Kode tenggat:
+
+  - TERLEWAT  Tanggal tenggat sudah lewat.
+  - HARI INI  Tenggat jatuh pada hari ini.
+  - H-1       Tenggat besok.
+  - H-3       Tenggat 2 sampai 3 hari lagi.
+  - AMAN      Tenggat lebih dari 3 hari lagi.
+
+Hitung mundur:
+
+  - Menampilkan jumlah hari, misalnya "5 hari lagi".
+  - Untuk tenggat hari ini, menampilkan jumlah jam atau "Kurang dari 1 jam
+    lagi".
+  - Jika jam tenggat hari ini sudah lewat, menampilkan "Jam tenggat sudah
+    lewat".
+  - Untuk tugas yang sudah lewat, menampilkan "Terlewat N hari".
+
+Ringkasan Beranda:
+
+  - Total tugas: jumlah seluruh entri tugas.
+  - Total materi: jumlah seluruh entri materi.
+
+Pengelompokan Tenggat:
+
+  - Minggu ini: 2 sampai 7 hari lagi.
+  - Nanti: lebih dari 7 hari lagi.
+  - Sudah: status tugas sudah Sudah, kapan pun tenggatnya.
+
+Zona waktu:
+
+  - Tanggal dan jam yang Anda isi diperlakukan sebagai waktu Indonesia Barat.
+  - Perhitungan hari mengikuti kalender WIB, bukan zona waktu perangkat.
+  - Hitung mundur jam mengikuti waktu saat halaman dibuka.
+
+Yang tidak dihitung:
+
+  - Tugas tanpa tenggat tidak masuk halaman Tenggat.
+  - Tugas berstatus Sudah tidak dihitung sebagai terlewat.
+  - Materi tidak memiliki tenggat.
+
+Kegunaan:
+
+  - Memberi sinyal cepat mana yang mendesak.
+  - Mengelompokkan pekerjaan agar tidak menumpuk.
+  - Mengurangi risiko melewatkan tenggat karena informasi tersebar.
+
+
+================================================================================
+21. DETAIL ENTRI
+================================================================================
+
+Detail entri terbuka sebagai panel di atas halaman.
+
+Bagian yang ditampilkan:
+
+  - Judul entri.
+  - Nama mata kuliah.
+  - Penanda jenis: Materi atau Tugas.
+  - Nomor pertemuan.
+  - Sumber: Google Drive, E-learning, Berkas, atau Lainnya.
+  - Peringatan jika tautan ditandai bermasalah.
+  - Panel berkas, jika ada.
+  - Isi tugas, jika ada.
+  - Catatan, jika ada.
+  - Status pengerjaan untuk tugas.
+  - Tenggat untuk tugas, lengkap dengan tanggal dan jam.
+  - Nama penambah.
+  - Waktu terakhir diperbarui.
+  - Tombol aksi.
+
+Aksi yang tersedia:
+
+  - Buka tautan, jika entri memiliki tautan.
+  - Salin tautan.
+  - Unduh berkas, jika entri memiliki berkas.
+  - Pratinjau berkas, untuk PDF dan gambar.
+  - Tutup pratinjau.
+  - Tutup panel.
+
+Aksi khusus Pengelola:
+
+  - Ubah.
+  - Tandai bermasalah atau Tandai normal.
+  - Hapus.
+
+Cara menutup:
+
+  - Klik tombol Tutup.
+  - Klik tombol X.
+  - Klik area gelap di luar panel.
+  - Tekan Escape.
+
+Pesan berkas yang mungkin muncul:
+
+  - "File ini hanya metadata mode demo..." jika berkas dibuat dalam mode demo.
+  - "File ini tidak ada di perangkat ini..." jika berkas lokal sudah hilang
+    atau dibuka di perangkat lain.
+  - "Tipe file ini tidak bisa dipratinjau. Unduh saja filenya." untuk jenis
+    yang tidak mendukung pratinjau.
+
+Kegunaan:
+
+  - Membaca detail tanpa kehilangan posisi daftar.
+  - Mengambil tautan atau berkas dengan cepat.
+  - Memeriksa status dan tenggat sebelum mengerjakan.
+  - Menjadi tempat aksi pengelola tanpa membuka halaman terpisah.
+
+
+================================================================================
+22. TAUTAN BERMASALAH
+================================================================================
+
+Pengelola dapat menandai tautan sebagai bermasalah.
+
+Cara menandai:
+
+  1.  Buka detail entri, atau buka menu aksi pada baris arsip.
+  2.  Klik Tandai bermasalah.
+  3.  Muncul pemberitahuan bahwa tautan ditandai bermasalah.
+
+Cara mengembalikan:
+
+  1.  Buka detail atau menu aksi.
+  2.  Klik Tandai normal.
+  3.  Pemberitahuan akan muncul.
+
+Tanda visual:
+
+  - Judul entri tampil dengan garis coret dan warna lebih redup.
+  - Detail entri menampilkan peringatan.
+  - Filter "Hanya tautan bermasalah" dapat menemukan semua entri bermasalah.
+
+Kegunaan:
+
+  - Menandai tautan yang sudah mati atau tidak bisa diakses.
+  - Memisahkan tautan yang perlu diperbarui.
+  - Menghindari mahasiswa membuka tautan yang sudah tidak berlaku.
+
+Catatan:
+
+  - Menandai bermasalah tidak menghapus tautan.
+  - Tautan tetap bisa dibuka meskipun ditandai, untuk keperluan pemeriksaan.
+  - Hanya Pengelola yang dapat mengubah tanda ini.
+
+
+================================================================================
+23. HALAMAN PENGELOLA
+================================================================================
+
+Halaman Pengelola adalah pusat administrasi data.
+
+Isinya:
+
+  1.  Gerbang mode Pengelola (jika masih Mahasiswa).
+  2.  Panel Berkas lokal.
+  3.  Panel Kosongkan data.
+  4.  Ringkasan data.
+
+Kegunaan:
+
+  - Melihat pemakaian berkas lokal.
+  - Membersihkan data dengan aman.
+  - Memeriksa jumlah entri, mata kuliah, dan tugas.
+
+Jika dibuka dalam mode Mahasiswa:
+
+  - Muncul ajakan masuk mode Pengelola dengan PIN.
+  - Tombol Masuk mode Pengelola membuka panel PIN.
+  - Setelah PIN benar, halaman Pengelola langsung dapat digunakan.
+
+
+================================================================================
+24. MODE PENGELOLA DAN PIN
+================================================================================
+
+Mode Pengelola adalah simulasi peran, bukan keamanan sungguhan.
+
+Cara masuk:
+
+  1.  Klik tombol akun (ikon pengguna) di kanan atas.
+  2.  Panel Masuk mode Pengelola terbuka.
+  3.  Masukkan PIN: komti2026
+  4.  Klik Masuk.
+  5.  Jika benar, muncul pemberitahuan dan menu Pengelola muncul.
+
+Jika PIN salah:
+
+  - Muncul pesan "PIN salah. Periksa kembali petunjuk di bawah kolom."
+  - Anda dapat mencoba lagi.
+
+Cara keluar:
+
+  - Klik tombol akun (ikon pengguna) di kanan atas saat mode Pengelola aktif.
+  - Mode kembali ke Mahasiswa dan pemberitahuan muncul.
+  - Menutup tab browser juga mengakhiri sesi.
+
+Yang perlu diingat:
+
+  - PIN ditampilkan sebagai petunjuk demo di panel.
+  - Jangan menganggap PIN ini sebagai proteksi data.
+  - Siapa pun yang memakai perangkat yang sama dapat masuk dengan PIN ini.
+
+Kegunaan:
+
+  - Mencegah perubahan tidak sengaja saat presentasi.
+  - Memisahkan tampilan mahasiswa dan pengelola.
+  - Memudahkan demo alur kerja dua peran.
+
+
+================================================================================
+25. KELOLA BERKAS LOKAL
+================================================================================
+
+Panel Berkas lokal ada di halaman Pengelola.
+
+Yang ditampilkan:
+
+  - Jumlah berkas lokal yang tersimpan.
+  - Jumlah entri bermode demo.
+  - Ruang yang terpakai.
+  - Perkiraan kuota penyimpanan browser, jika tersedia.
+  - Keterangan jika penyimpanan berkas tidak tersedia.
+
+Cara memakai:
+
+  1.  Buka halaman Pengelola.
+  2.  Lihat angka pemakaian untuk mengetahui apakah ruang hampir penuh.
+  3.  Jika perlu, klik Hapus semua berkas lokal.
+  4.  Baca konfirmasi, lalu klik Hapus berkas.
+
+Efek menghapus semua berkas lokal:
+
+  - Isi berkas dihapus dari perangkat.
+  - Entri tetap ada.
+  - Nama, ukuran, dan metadata berkas tetap terlihat.
+  - Pratinjau dan unduhan tidak tersedia sampai berkas diunggah ulang.
+  - Status pengerjaan tidak berubah.
+
+Kegunaan:
+
+  - Mengosongkan ruang penyimpanan browser.
+  - Membersihkan berkas demo atau berkas lama.
+  - Mengetahui berapa banyak berkas yang bergantung pada perangkat ini.
+
+Catatan:
+
+  - Berkas lokal juga ikut dihapus saat data dibersihkan.
+  - Berkas lokal tidak bisa diakses dari perangkat lain.
+  - Untuk berbagi, gunakan tautan Drive atau e-learning.
+
+
+================================================================================
+26. MENGOSONGKAN DATA
+================================================================================
+
+Panel Kosongkan data menyediakan dua pilihan.
+
+Pilihan 1: Kosongkan semua entri
+
+  - Menghapus seluruh entri.
+  - Menghapus status pengerjaan terkait.
+  - Menghapus berkas lokal terkait.
+  - Mata kuliah tetap disimpan.
+  - Konfirmasi menyebutkan jumlah entri dan berkas lokal yang akan dihapus.
+
+Pilihan 2: Kosongkan semuanya (termasuk mata kuliah)
+
+  - Menghapus seluruh entri.
+  - Menghapus seluruh mata kuliah.
+  - Menghapus seluruh status pengerjaan.
+  - Menghapus seluruh berkas lokal.
+  - Data kembali kosong tanpa mata kuliah contoh.
+
+Cara memakai:
+
+  1.  Pastikan Anda memang ingin menghapus data.
+  2.  Klik salah satu tombol kosongkan.
+  3.  Baca konfirmasi dengan saksama.
+  4.  Klik tombol konfirmasi untuk melanjutkan.
+  5.  Muncul pemberitahuan hasil.
+
+Kegunaan:
+
+  - Memulai kelas baru dari awal.
+  - Membersihkan data percobaan.
+  - Menghapus data sebelum menyerahkan perangkat.
+
+Catatan:
+
+  - Tindakan ini tidak bisa dibatalkan dari dalam aplikasi.
+  - Pastikan Anda memang ingin menghapus data sebelum melanjutkan.
+  - Berkas lokal yang sudah dihapus tidak bisa dipulihkan dari JSON.
+
+
+================================================================================
+27. RINGKASAN DATA
+================================================================================
+
+Di halaman Pengelola terdapat ringkasan:
+
+  - Entri: jumlah seluruh materi dan tugas.
+  - Mata kuliah: jumlah mata kuliah.
+  - Tugas: jumlah entri berjenis tugas.
+
+Kegunaan:
+
+  - Memeriksa kondisi data kelas saat ini.
+  - Mengetahui ukuran arsip kelas.
+  - Membandingkan data sebelum dan sesudah perubahan.
+
+Catatan:
+
+  - Ringkasan menghitung data yang ada di perangkat saat ini.
+  - Ringkasan tidak menghitung status pengerjaan atau berkas lokal.
+
+
+================================================================================
+28. TEMA TERANG DAN GELAP
+================================================================================
+
+ArsipKelas memiliki dua tema:
+
+  - Terang: latar putih dengan aksen warna.
+  - Gelap: latar gelap dengan aksen yang lebih terang.
+
+Cara mengganti:
+
+  1.  Klik tombol ikon bulan atau matahari di kanan atas.
+  2.  Tema langsung berubah.
+  3.  Pilihan tersimpan di perangkat ini dan dipakai lagi saat halaman dibuka.
+
+Yang perlu diketahui:
+
+  - Tema awal selalu terang.
+  - Pilihan tema tidak mengikuti pengaturan sistem secara otomatis.
+  - Jika penyimpanan browser diblokir, pilihan tema mungkin tidak bertahan.
+  - Tema tidak mengubah data, status, atau isi arsip.
+
+Kegunaan:
+
+  - Mengurangi kelelahan mata saat malam.
+  - Menyesuaikan tampilan saat presentasi.
+  - Memberi kenyamanan tanpa mengubah isi.
+
+
+================================================================================
+29. NOTIFIKASI BROWSER
+================================================================================
+
+Halaman Tenggat memiliki kontrol notifikasi browser.
+
+Cara mengaktifkan:
+
+  1.  Buka halaman Tenggat.
+  2.  Klik tautan Aktifkan.
+  3.  Browser meminta izin notifikasi. Pilih Izinkan.
+  4.  Setelah aktif, muncul keterangan Notifikasi aktif.
+  5.  Klik Kirim contoh untuk mencoba notifikasi.
+
+Jika ditolak atau tidak didukung:
+
+  - Muncul keterangan "Notifikasi browser tidak aktif."
+  - Izin yang sudah ditolak harus diubah melalui pengaturan browser.
+
+Batasan penting:
+
+  - Notifikasi ini bukan pengingat otomatis terjadwal.
+  - Tidak ada pengingat yang berjalan di latar belakang.
+  - Notifikasi hanya bisa muncul saat aplikasi dibuka atau saat tombol Kirim
+    contoh diklik.
+  - Jangan mengandalkan notifikasi sebagai satu-satunya pengingat tenggat.
+
+Kegunaan:
+
+  - Menguji apakah browser mendukung notifikasi.
+  - Memberi sinyal cepat saat aplikasi sedang dibuka.
+  - Menjadi pelengkap, bukan pengganti, kebiasaan memeriksa halaman Tenggat.
+
+
+================================================================================
+30. PENYIMPANAN DATA DAN PRIVASI
+================================================================================
+
+Yang perlu dipahami:
+
+  - ArsipKelas menyimpan data di browser pada perangkat yang Anda pakai.
+  - Tidak ada akun, login daring, atau server pusat tempat data kelas
+    dikumpulkan.
+  - Data tidak otomatis tersinkron ke perangkat lain.
+  - Membuka aplikasi di perangkat lain akan menampilkan data yang berbeda,
+    kecuali Anda menyalinnya secara manual.
+
+Data yang tersimpan:
+
+  - Mata kuliah dan entri.
+  - Status pengerjaan tugas.
+  - Nama penambah terakhir.
+  - Pilihan tema.
+  - Berkas lokal, jika diunggah dan penyimpanan tersedia.
+
+Data yang tidak ikut berpindah otomatis:
+
+  - Status pengerjaan.
+  - Berkas lokal.
+  - Pilihan tema.
+  - Nama profil terakhir.
+
+
+Cara menghapus data:
+
+  - Gunakan panel Kosongkan data di halaman Pengelola.
+  - Menghapus data browser juga akan menghapus arsip.
+  - Mode privat atau penyimpanan yang diblokir dapat membuat data hilang saat
+    tab ditutup.
+
+Privasi:
+
+  - Jangan menyimpan informasi sensitif di arsip kelas.
+  - Siapa pun yang memakai perangkat dan browser yang sama dapat melihat data.
+  - PIN Pengelola bukan pengaman data.
+  - Berkas lokal tidak diunggah ke internet oleh ArsipKelas, tetapi tautan
+    eksternal tetap mengikuti layanan asalnya.
+
+Kegunaan bagian ini:
+
+  - Menghindari kesalahpahaman bahwa data otomatis tersinkron.
+  - Mendorong kebiasaan mencadangkan data.
+  - Menjelaskan mengapa berkas atau status bisa hilang saat pindah perangkat.
+
+
+================================================================================
+31. ALUR KERJA YANG DISARANKAN
+================================================================================
+
+Untuk pengelola kelas:
+
+  1.  Siapkan daftar mata kuliah di awal semester.
+  2.  Setiap selesai kelas, tambahkan materi pada pertemuan yang sesuai.
+  3.  Saat dosen memberi tugas, tambahkan entri Tugas dengan tenggat lengkap.
+  4.  Gunakan catatan untuk hal penting yang tidak muat di judul.
+  5.  Periksa tautan secara berkala. Tandai tautan bermasalah jika sudah mati.
+  6.  Periksa ringkasan data secara berkala.
+  7.  Sebelum presentasi, pastikan data demo dan tautan sudah rapi.
+
+Untuk mahasiswa:
+
+  1.  Buka Beranda setiap hari.
+  2.  Periksa dua kotak ringkasan dan daftar tenggat terdekat. Jika ada yang
+     mendesak, buka halaman Tenggat.
+  3.  Gunakan pencarian saat membutuhkan materi lama.
+  4.  Gunakan filter mata kuliah dan jenis untuk menyiapkan daftar belajar.
+  5.  Tandai status tugas agar progres terlihat.
+  6.  Aktifkan tema gelap jika belajar malam.
+  7.  Jangan mengandalkan satu perangkat saja tanpa cadangan.
+
+Untuk kerja kelompok:
+
+  1.  Tentukan satu orang sebagai pengelola data utama.
+  2.  Gunakan satu sumber tautan, misalnya Google Drive kelas.
+  3.  Hindari menambahkan tautan WhatsApp yang mudah kedaluwarsa.
+  4.  Sebelum berganti pengelola, pastikan data penting sudah disampaikan lewat
+      sumber bersama seperti tautan Drive.
+
+Kebiasaan penamaan yang baik:
+
+  - Gunakan judul yang spesifik, misalnya "Slide pertemuan 4 - Query SQL",
+    bukan hanya "Materi".
+  - Cantumkan jenis kegiatan di judul jika perlu, misalnya "Tugas 3" atau
+    "Kuis 1".
+  - Isi catatan dengan informasi tambahan, bukan menyalin seluruh judul.
+  - Pilih pertemuan yang benar agar filter pertemuan berguna.
+
+
+================================================================================
+32. TIPS PENGGUNAAN
+================================================================================
+
+  - Tekan Enter di kotak pencarian Beranda untuk langsung membuka hasil.
+  - Klik kotak Total tugas atau Total materi di Beranda untuk membuka Arsip
+    yang sudah tersaring sesuai jenisnya.
+  - Klik nama mata kuliah di Beranda untuk membuka arsip yang sudah tersaring.
+  - Gunakan beberapa kata di pencarian untuk hasil yang lebih tepat. Semua kata
+    harus cocok.
+  - Jika hasil kosong, hapus satu kata atau reset filter.
+  - Gunakan urutan Tenggat terdekat saat menyusun prioritas.
+  - Gunakan filter "Hanya tautan bermasalah" sebelum membagikan arsip ke kelas.
+  - Tandai tugas Sudah agar tidak muncul sebagai terlewat.
+  - Buka detail entri lalu gunakan Salin untuk mengirim tautan ke teman.
+  - Gunakan tombol Buka pada baris untuk membuka tautan tanpa membuka detail.
+  - Manfaatkan tombol Escape untuk menutup panel dengan cepat.
+  - Di ponsel, gunakan navigasi bawah dan tombol Tambah mengambang.
+  - Perbesar teks browser jika perlu; tata letak tetap menyesuaikan.
+  - Simpan cadangan JSON dengan nama yang menyertakan tanggal.
+  - Sebelum menghapus, pastikan data tidak lagi dibutuhkan.
+  - Jika memakai mode demo berkas, ingat bahwa isi file tidak tersimpan.
+
+
+================================================================================
+35. BATASAN YANG PERLU DIKETAHUI
+================================================================================
+
+  - Data tersimpan per perangkat dan per browser. Tidak ada sinkronisasi
+    otomatis.
+
+  - Status pengerjaan bersifat lokal dan bisa berbeda di perangkat lain.
+
+  - Berkas lokal tidak bisa dibuka dari perangkat lain, dan
+    dapat hilang jika data browser dibersihkan.
+
+  - Mode demo berkas hanya menyimpan nama dan ukuran, bukan isi file.
+
+  - Notifikasi browser bukan pengingat otomatis. Tidak ada pengingat latar
+    belakang.
+
+  - Pengelola memakai PIN demo. Ini bukan autentikasi atau keamanan sungguhan.
+
+  - Tautan WhatsApp tidak didukung untuk entri baru.
+
+  - Materi tidak memiliki tenggat atau status pengerjaan.
+
+  - Tugas tanpa tenggat tidak muncul di halaman Tenggat.
+
+  - Pencarian tidak mencari nama dosen. Gunakan halaman Mata Kuliah untuk
+    melihat dosen.
+
+  - Satu entri hanya boleh memiliki satu berkas.
+
+  - Ukuran berkas maksimal 10 MB.
+
+  - Hanya PDF dan gambar tertentu yang bisa dipratinjau. Jenis lain harus
+    diunduh.
+
+  - Menghapus mata kuliah juga menghapus seluruh entri dan berkas lokal di
+    dalamnya.
+
+  - Menghapus atau mengosongkan data tidak bisa dibatalkan tanpa cadangan.
+
+  - Tema awal selalu terang dan pilihan tidak mengikuti pengaturan sistem.
+
+  - Data contoh berisi lima mata kuliah, tetapi tidak memiliki entri.
+
+
+================================================================================
+36. PEMECAHAN MASALAH
+================================================================================
+
+Tidak bisa menambah atau mengubah data
+
+  Penyebab umum: masih mode Mahasiswa.
+  Solusi: klik tombol akun (ikon pengguna) di kanan atas, masukkan PIN komti2026, lalu coba
+  lagi.
+
+Tombol Pengelola tidak muncul
+
+  Penyebab umum: belum masuk mode Pengelola.
+  Solusi: masuk dengan PIN. Menu Pengelola hanya tersedia untuk Pengelola.
+
+PIN ditolak
+
+  Penyebab umum: salah ketik.
+  Solusi: gunakan komti2026, tanpa spasi tambahan. Periksa huruf besar-kecil.
+
+Materi tidak bisa disimpan
+
+  Penyebab umum: belum ada tautan dan belum ada berkas.
+  Solusi: isi tautan yang valid atau unggah berkas.
+
+Tugas tidak bisa disimpan
+
+  Penyebab umum: belum ada tautan, berkas, atau isi teks; atau tanggal/jam
+  tenggat belum diisi.
+  Solusi: lengkapi salah satu sumber tugas dan isi tenggat.
+
+Tautan ditolak
+
+  Penyebab umum: alamat bukan http/https, atau tautan WhatsApp.
+  Solusi: gunakan tautan Drive, e-learning, atau sumber lain yang valid. Untuk
+  WhatsApp, salin isi pesannya ke isi teks atau catatan.
+
+Pencarian tidak menemukan apa pun
+
+  Penyebab umum: terlalu banyak kata, salah ejaan, atau filter masih aktif.
+  Solusi: kurangi kata kunci, periksa ejaan, hapus chip filter, atau klik Reset.
+
+Berkas tidak bisa dipratinjau
+
+  Penyebab umum: jenis berkas tidak mendukung pratinjau.
+  Solusi: klik Unduh, lalu buka dengan aplikasi yang sesuai. Pratinjau hanya
+  untuk PDF dan gambar PNG/JPG/JPEG/WEBP.
+
+Berkas tidak ditemukan
+
+  Penyebab umum: berkas dihapus, data browser dibersihkan, atau entri dibuka di
+  perangkat lain.
+  Solusi: minta pengelola membagikan tautan Drive, atau unggah ulang berkas di
+  perangkat asal.
+
+Berkas berstatus DEMO
+
+  Penyebab umum: penyimpanan berkas di browser tidak tersedia.
+  Solusi: gunakan browser lain yang mendukung, atau andalkan tautan Drive.
+  Metadata tetap tersimpan, tetapi isi file tidak.
+
+Data hilang setelah menutup browser
+
+  Penyebab umum: mode privat, penyimpanan diblokir, atau data browser
+  dibersihkan.
+  Solusi: gunakan jendela normal, izinkan penyimpanan, dan pulihkan dari
+  cadangan JSON.
+
+Data tidak muncul di perangkat lain
+
+  Penyebab umum: data tidak tersinkron otomatis.
+  Solusi: buka ArsipKelas di perangkat dan browser yang sama, atau akses sumber
+  file/tautan aslinya.
+
+Notifikasi tidak muncul
+
+  Penyebab umum: izin ditolak, browser tidak mendukung, atau aplikasi tidak
+  sedang dibuka.
+  Solusi: izinkan notifikasi di pengaturan browser dan buka aplikasi. Ingat,
+  tidak ada pengingat otomatis latar belakang.
+
+Tema kembali terang setelah dibuka ulang
+
+  Penyebab umum: penyimpanan browser diblokir atau dibersihkan.
+  Solusi: izinkan penyimpanan situs, lalu pilih tema lagi.
+
+Tampilan terasa sempit di ponsel
+
+  Penyebab umum: zoom browser terlalu besar atau orientasi layar.
+  Solusi: gunakan tampilan normal, putar layar, atau perkecil zoom. Navigasi
+  bawah tetap tersedia di layar kecil.
+
+Halaman tidak ditemukan
+
+  Penyebab umum: alamat salah atau tautan lama.
+  Solusi: kembali ke Beranda melalui tombol yang tersedia.
+
+
+================================================================================
+37. ISTILAH PENTING
+================================================================================
+
+Arsip
+  Kumpulan seluruh materi dan tugas kelas.
+
+Entri
+  Satu baris data di arsip. Bisa berupa materi atau tugas.
+
+Materi
+  Bahan belajar yang tidak memiliki tenggat atau status pengerjaan.
+
+Tugas
+  Pekerjaan yang memiliki tenggat dan status pengerjaan.
+
+Pertemuan
+  Nomor sesi kelas, dari 1 sampai 16.
+
+Sumber
+  Asal entri: Google Drive, E-learning, Berkas, atau Lainnya.
+
+Tenggat
+  Tanggal dan jam batas waktu tugas.
+
+Kode tenggat
+  Label singkat seperti TERLEWAT, HARI INI, H-1, H-3, atau AMAN.
+
+Hitung mundur
+  Keterangan sisa waktu menuju tenggat, misalnya "5 hari lagi".
+
+Status pengerjaan
+  Penanda Belum atau Sudah untuk tugas.
+
+Tautan bermasalah
+  Tanda bahwa tautan entri tidak lagi dapat diandalkan.
+
+Berkas lokal
+  Berkas yang disimpan di perangkat ini, bukan di layanan eksternal.
+
+Mode demo berkas
+  Mode cadangan saat isi berkas tidak dapat disimpan. Hanya nama dan ukuran
+  yang tersimpan.
+
+Pengelola
+  Peran yang dapat menambah, mengubah, dan menghapus data kelas.
+
+Mahasiswa
+  Peran yang dapat melihat arsip dan mengubah status pengerjaan.
+
+
+JSON
+  Format berkas teks untuk mencadangkan dan memindahkan data ArsipKelas.
+
+
+================================================================================
+PENUTUP
+================================================================================
+
+ArsipKelas dibuat untuk membuat materi dan tugas kelas lebih mudah ditemukan,
+dipantau, dan dibagikan secara tertib. Gunakan pencarian dan filter untuk
+menemukan data lama, halaman Tenggat untuk mengatur prioritas, serta fitur
+Periksa data sebelum menghapus.
+
+Jika Anda pengelola kelas, biasakan menambah data segera setelah kelas selesai
+dan mencadangkan data secara berkala. Jika Anda mahasiswa, periksa halaman
+Tenggat setiap hari dan gunakan status pengerjaan untuk memantau progres.
+
+Selamat menggunakan ArsipKelas.
+
+================================================================================
+Akhir dokumen
+================================================================================
